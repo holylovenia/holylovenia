@@ -1,1 +1,1 @@
-![Metrics](./github-metrics.svg?v=c6d6908caf26)
+![Metrics](./github-metrics.svg?v=11c7c0d923bf)
